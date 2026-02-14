@@ -1,0 +1,16 @@
+{
+  "name": "com.tesseract.core",
+  "displayName": "Tesseract Core",
+  "version": "1.1.0",
+  "unity": "6000.0",
+  "description": "Core utilities for Tesseract Studio projects: Singleton pattern, extension methods, serializable dictionary, and common helpers.",
+  "author": {
+    "name": "Tesseract Studio"
+  },
+  "keywords": [
+    "singleton",
+    "extensions",
+    "utilities",
+    "core"
+  ]
+}
